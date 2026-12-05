@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#132d24">
+  <title>LabSlot · Campus workstation booking</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <div class="brand"><span class="mark" aria-hidden="true">L</span> LabSlot</div>
+  <span class="demo">● Local demo</span>
+</div></header>
+<main class="wrap">
+  <section class="hero">
+    <div class="hero-text">
+      <p class="eyebrow">CAMPUS WORKSTATIONS</p>
+      <h1>Find your next<br>lab slot.</h1>
+      <p>Reserve a workstation in Lab A, or join the waitlist if your preferred time is taken.</p>
+    </div>
+    <aside class="account">
+      <p class="eyebrow">TRY THE DEMO</p>
+      <label for="student">Act as a student</label>
+      <select id="student">
+        <option value="asha">Asha</option><option value="kabir">Kabir</option><option value="meera">Meera</option>
+      </select>
+      <p>Switch students to see how the waitlist works. These are demo profiles, not real accounts.</p>
+    </aside>
+  </section>
+  <section class="schedule" aria-labelledby="schedule-title">
+    <div class="section-head"><div><p class="eyebrow">LAB A · 30-MINUTE SESSIONS</p><h2 id="schedule-title">Booking schedule</h2></div>
+      <div class="date"><label for="day">Date</label><select id="day"></select></div>
+    </div>
+    <div class="stats" aria-label="Day summary"><div><strong id="open-count">–</strong> available</div><div><strong id="own-count">–</strong> your bookings</div><div><strong id="queue-count">–</strong> waitlists joined</div></div>
+    <div class="status-line"><p id="feedback" role="status" aria-live="polite">Loading schedule…</p><button id="refresh" class="secondary" type="button">Refresh</button></div>
+    <div id="slots" class="cards" aria-label="Workstation slots"></div>
+  </section>
+</main>
+<footer class="wrap">LabSlot <span>·</span> A campus booking project</footer>
+</body>
+</html>
