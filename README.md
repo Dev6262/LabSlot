@@ -54,6 +54,4 @@ Tests cover simultaneous requests, the database constraint, promotion order, wai
 
 LabSlot is a local demo with fictional student profiles, not a production reservation system. The profile picker is not authentication. Do not expose this demo to the public internet as a working service. Production would require sign-in, authorization, an admin schedule, and explicit time-zone handling.
 
-## Explain it in an interview
 
-Start with the race: two students can both see an open slot before either request reaches the server. The availability badge is only a snapshot. The server decides inside a database transaction, and the unique index is a final backstop. A cancellation and promotion use the same transaction, so another request cannot take the opening between those two actions.
